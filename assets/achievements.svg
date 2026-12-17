@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" role="img" aria-label="Build trajectory: foundations in C, C++ and Python, Calculator project, Registration App project, next goals.">
+<defs><linearGradient id="tl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9BD2A"/><stop offset="1" stop-color="#5EE7FF"/></linearGradient></defs>
+<rect x="10" y="10" width="252" height="92" rx="14" fill="#0F1626" stroke="#1E293B"/>
+<text x="136" y="62" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#D9BD2A">2</text>
+<text x="136" y="86" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#5EE7FF">PROJECTS BUILT</text>
+<rect x="274" y="10" width="252" height="92" rx="14" fill="#0F1626" stroke="#1E293B"/>
+<text x="400" y="62" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#D9BD2A">3</text>
+<text x="400" y="86" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#5EE7FF">CORE LANGUAGES</text>
+<rect x="538" y="10" width="252" height="92" rx="14" fill="#0F1626" stroke="#1E293B"/>
+<text x="664" y="62" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#D9BD2A">4</text>
+<text x="664" y="86" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#5EE7FF">FRONTEND SKILLS</text>
+<text x="10" y="140" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#9AA7BD">THE BUILD TRAJECTORY · MILESTONES</text>
+<line x1="44" y1="200" x2="44" y2="420" stroke="#1E293B" stroke-width="3"/>
+<line x1="44" y1="200" x2="44" y2="352" stroke="url(#tl)" stroke-width="3"/>
+<circle cx="44" cy="200" r="12" fill="#D9BD2A" stroke="#0A0F1C" stroke-width="3"/>
+<rect x="76" y="170" width="714" height="62" rx="12" fill="#0F1626" stroke="#1E293B"/>
+<text x="94" y="194" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#D9BD2A">01 · Foundations</text>
+<text x="94" y="220" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#E8ECF4">Learning programming with C, C++ and Python</text>
+<circle cx="44" cy="273" r="12" fill="#D9BD2A" stroke="#0A0F1C" stroke-width="3"/>
+<rect x="76" y="243" width="714" height="62" rx="12" fill="#0F1626" stroke="#1E293B"/>
+<text x="94" y="267" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#D9BD2A">02 · Frontend project</text>
+<text x="94" y="293" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#E8ECF4">Calculator with a history panel (HTML, CSS, JavaScript)</text>
+<circle cx="44" cy="346" r="12" fill="#D9BD2A" stroke="#0A0F1C" stroke-width="3"/>
+<rect x="76" y="316" width="714" height="62" rx="12" fill="#0F1626" stroke="#1E293B"/>
+<text x="94" y="340" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#D9BD2A">03 · Backend project</text>
+<text x="94" y="366" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#E8ECF4">Registration App with Flask and form validation</text>
+<circle cx="44" cy="419" r="12" fill="#0A0F1C" stroke="#5EE7FF" stroke-width="3" stroke-dasharray="4 3"/>
+<rect x="76" y="389" width="714" height="62" rx="12" fill="#0F1626" stroke="#1E293B"/>
+<text x="94" y="413" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#5EE7FF">04 · Next goals</text>
+<text x="94" y="439" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#E8ECF4">More projects, React practice and a first open-source contribution</text>
+</svg>

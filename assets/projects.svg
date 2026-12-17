@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 454" width="800" height="454" role="img" aria-label="Featured projects: Calculator and Registration App">
+<rect x="10" y="10" width="780" height="206" rx="14" fill="#0F1626" stroke="#1E293B"/>
+<rect x="34" y="10" width="64" height="4" rx="2" fill="#D9BD2A"/>
+<text x="34" y="46" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#5EE7FF">PROJECT 01</text>
+<text x="34" y="80" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#D9BD2A">Calculator</text>
+<text x="34" y="108" font-family="'Courier New', Consolas, monospace" font-size="16" fill="#5EE7FF" xml:space="preserve">HTML · CSS · JavaScript</text>
+<text x="34" y="142" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#E8ECF4">A browser-based calculator with basic arithmetic operations, percentage</text>
+<text x="34" y="166" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#E8ECF4">calculation, delete and clear functionality, and an interactive calculation</text>
+<text x="34" y="190" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#E8ECF4">history panel.</text>
+<rect x="10" y="232" width="780" height="206" rx="14" fill="#0F1626" stroke="#1E293B"/>
+<rect x="34" y="232" width="64" height="4" rx="2" fill="#5EE7FF"/>
+<text x="34" y="268" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#5EE7FF">PROJECT 02</text>
+<text x="34" y="302" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#D9BD2A">Registration App</text>
+<text x="34" y="330" font-family="'Courier New', Consolas, monospace" font-size="16" fill="#5EE7FF" xml:space="preserve">Python · Flask · HTML · CSS</text>
+<text x="34" y="364" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#E8ECF4">A Flask-based registration form with fields for name, email, phone, gender, date</text>
+<text x="34" y="388" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#E8ECF4">of birth, password, confirm password, and address. It includes required-field</text>
+<text x="34" y="412" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#E8ECF4">validation and password confirmation.</text>
+</svg>
