@@ -15,7 +15,7 @@
 
 ## 👩‍💻 About Me
 
-Hi, I'm **Sneha** — an aspiring software developer from Habra, West Bengal, India. I learn by building: small, focused projects in **C, C++ and Python** on the programming side, and **HTML, CSS, JavaScript and Flask** for the web. I also practise problem solving on LeetCode.
+Hi, I'm **Sneha** — an aspiring software developer from Habra, West Bengal, India. I learn by building: small, focused projects in **C, C++ and Python** on the programming side, and **HTML, CSS, JavaScript** for the web. I also practise problem solving on LeetCode.
 
 ```text
 > whoami
@@ -25,7 +25,7 @@ Hi, I'm **Sneha** — an aspiring software developer from Habra, West Bengal, In
   Habra, West Bengal, India
 
 > stack
-  C · C++ · Python · HTML · CSS · JavaScript · React · Flask
+  C · C++ · Python · HTML · CSS · JavaScript ·
 
 > focus
   building projects · problem solving · learning every day
